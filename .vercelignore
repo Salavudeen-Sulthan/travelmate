@@ -1,0 +1,9 @@
+node_modules
+.git
+.insforge
+dist
+.env.local
+.DS_Store
+*.sql
+package-lock.json
+AGENTS.md
